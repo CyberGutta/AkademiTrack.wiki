@@ -6,9 +6,9 @@ AkademiTrack is an automated attendance registration tool designed specifically 
 
 New to AkademiTrack? Follow these steps:
 
-1. [[Installation Guide](https://claude.ai/chat/Installation-Guide) - Get AkademiTrack running on your system
-2. [[First Time Setup](https://claude.ai/chat/First-Time-Setup)](First-Time-Setup) - Configure your Feide credentials
-3. [[User Guide](https://claude.ai/chat/User-Guide)](User-Guide) - Begin automating your attendance registration
+1. [Installation Guide](https://claude.ai/chat/Installation-Guide) - Get AkademiTrack running on your system
+2. [First Time Setup](https://claude.ai/chat/First-Time-Setup)] - Configure your Feide credentials
+3. [User Guide](https://claude.ai/chat/User-Guide)] - Begin automating your attendance registration
 
 ## 📚 Documentation
 
