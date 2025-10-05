@@ -18,13 +18,13 @@ New to AkademiTrack? Follow these steps:
 - [User Guide](https://github.com/CyberGutta/AkademiTrack/wiki/User-Guide)- Learn how to use all features effectively
 
 ### Configuration & Help
-- [Settings & Configuration](https://claude.ai/chat/Settings-Configuration) - Customize AkademiTrack to your preferences
-- [Troubleshooting](https://claude.ai/chat/Troubleshooting) - Solutions to common problems
-- [FAQ](https://claude.ai/chat/FAQ) - Frequently asked questions
+- [Settings & Configuration](https://github.com/CyberGutta/AkademiTrack/wiki/Settings-Configuration) - Customize AkademiTrack to your preferences
+- [Troubleshooting](https://github.com/CyberGutta/AkademiTrack/wiki/Troubleshooting) - Solutions to common problems
+- [FAQ](https://github.com/CyberGutta/AkademiTrack/wiki/FAQ) - Frequently asked questions
 
 ### For Developers
-- [Development Guide](https://claude.ai/chat/Development-Guide) - Contributing to AkademiTrack
-- [Changelog](https://claude.ai/chat/Changelog) - Version history and updates
+- [Development Guide](https://github.com/CyberGutta/AkademiTrack/wiki/Development-Guide) - Contributing to AkademiTrack
+- [Changelog](https://github.com/CyberGutta/AkademiTrack/wiki/Changelog) - Version history and updates
 
 ## ✨ Key Features
 
