@@ -44,14 +44,10 @@ Our buddy Mustafa was our main tester, and he was excellent at it. He gave us va
 
 ### System Flow Overview
 
-Below is the complete flow of how AkademiTrack operates from start to finish:
+Below is the complete flow of how AkademiTracks bot operates from start to finish:
+<img width="1941" height="1226" alt="image" src="https://github.com/user-attachments/assets/6c6f3612-f9ac-444b-ab67-31ffe9691430" />
 
-![AkademiTrack Flow Chart](path/to/flowchart.png)
-*[Insert your Mermaid flowchart here or as an image]*
 
-```mermaid
-[Your flowchart code here]
-```
 
 ### Authentication System
 
