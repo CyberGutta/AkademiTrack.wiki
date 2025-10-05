@@ -67,7 +67,7 @@ Stay tuned for upcoming features and improvements. Check the GitHub repository f
 ## Version History
 
 ### Release Links
-- [[v1.0.0](https://github.com/CyberGutta/AkademiTrack/releases/tag/v1.0.0)](https://github.com/CyberGutta/AkademiTrack/releases/tag/v1.0.0) - October 5, 2025
+- [v1.0.0](https://github.com/CyberGutta/AkademiTrack/releases/tag/v1.0.0) - October 5, 2025
 
 ### GitHub Releases
 For binary downloads and release notes, visit:
