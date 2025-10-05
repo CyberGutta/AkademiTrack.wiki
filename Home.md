@@ -61,12 +61,12 @@ New to AkademiTrack? Follow these steps:
 
 ## 👥 Contributors
 
-- **Andreas Nilsen** ([[@CyberNilsen](https://github.com/CyberNilsen)](https://github.com/CyberNilsen))
-- **Mathias Hansen** ([[@CyberHansen](https://github.com/CyberHansen)](https://github.com/CyberHansen))
+- **Andreas Nilsen** [@CyberNilsen](https://github.com/CyberNilsen)]
+- **Mathias Hansen** [@CyberHansen](https://github.com/CyberHansen)]
 
 ## 📄 License
 
-AkademiTrack is licensed under the MIT License. See the [[LICENSE](https://github.com/CyberGutta/AkademiTrack/blob/master/LICENSE)](https://github.com/CyberGutta/AkademiTrack/blob/master/LICENSE) file for details.
+AkademiTrack is licensed under the MIT License. See the [LICENSE](https://github.com/CyberGutta/AkademiTrack/blob/master/LICENSE) file for details.
 
 ## 🔗 Links
 
