@@ -75,24 +75,7 @@ A behind-the-scenes look at how AkademiTrack came to life, written by the develo
 
 ---
 
-## 🤝 Collaboration Story
 
-### Division of Labor
-**Andreas's Focus:**
-- [Main responsibilities]
-
-**Mathias's Focus:**
-- [Main responsibilities]
-
-### Working Together
-[Share how you collaborated - tools used, communication methods, pair programming sessions, etc.]
-
-**Collaboration Highlights:**
-- [Memorable moments working together]
-- [How you resolved disagreements]
-- [What worked well in your partnership]
-
----
 
 ## 🐛 Notable Bugs & Fixes
 
