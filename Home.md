@@ -23,8 +23,8 @@ New to AkademiTrack? Follow these steps:
 - [FAQ](https://claude.ai/chat/FAQ) - Frequently asked questions
 
 ### For Developers
-- [[Development Guide](https://claude.ai/chat/Development-Guide)](Development-Guide) - Contributing to AkademiTrack
-- [[Changelog](https://claude.ai/chat/Changelog)](Changelog) - Version history and updates
+- [Development Guide](https://claude.ai/chat/Development-Guide) - Contributing to AkademiTrack
+- [Changelog](https://claude.ai/chat/Changelog) - Version history and updates
 
 ## ✨ Key Features
 
@@ -54,9 +54,9 @@ New to AkademiTrack? Follow these steps:
 
 ## 🆘 Need Help?
 
-- Check the **[[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)** page
-- Visit the **[[FAQ](https://claude.ai/chat/FAQ)](FAQ)** page
-- [[Create an issue](https://github.com/CyberGutta/AkademiTrack/issues)](https://github.com/CyberGutta/AkademiTrack/issues) on GitHub
+- Check the **[Troubleshooting](https://claude.ai/chat/Troubleshooting)** page
+- Visit the **[FAQ](https://claude.ai/chat/FAQ)** page
+- [Create an issue](https://github.com/CyberGutta/AkademiTrack/issues) on GitHub
 - Contact the developers directly
 
 ## 👥 Contributors
@@ -70,9 +70,9 @@ AkademiTrack is licensed under the MIT License. See the [[LICENSE](https://githu
 
 ## 🔗 Links
 
-- **[[GitHub Repository](https://github.com/CyberGutta/AkademiTrack)](https://github.com/CyberGutta/AkademiTrack)**
-- **[[Latest Release](https://github.com/CyberGutta/AkademiTrack/releases)](https://github.com/CyberGutta/AkademiTrack/releases)**
-- **[[Project Website](https://cybergutta.github.io/AkademietTrack/)](https://cybergutta.github.io/AkademietTrack/)**
+- **[GitHub Repository](https://github.com/CyberGutta/AkademiTrack)**
+- **[Latest Release](https://github.com/CyberGutta/AkademiTrack/releases)**
+- **[Project Website](https://cybergutta.github.io/AkademietTrack/)**
 
 ---
 
