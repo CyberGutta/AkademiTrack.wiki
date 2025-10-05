@@ -13,9 +13,9 @@ New to AkademiTrack? Follow these steps:
 ## 📚 Documentation
 
 ### Getting Started
-- [Installation Guide](https://claude.ai/chat/Installation-Guide) - Platform-specific installation instructions for Windows, macOS, and Linux
-- [First Time Setup](https://claude.ai/chat/First-Time-Setup) - Configure Feide login and school selection
-- [User Guide](https://claude.ai/chat/User-Guide)- Learn how to use all features effectively
+- [Installation Guide](https://github.com/CyberGutta/AkademiTrack/wiki/Installation-Guide) - Platform-specific installation instructions for Windows, macOS, and Linux
+- [First Time Setup](https://github.com/CyberGutta/AkademiTrack/wiki/First-Time-Setup) - Configure Feide login and school selection
+- [User Guide](https://github.com/CyberGutta/AkademiTrack/wiki/User-Guide)- Learn how to use all features effectively
 
 ### Configuration & Help
 - [Settings & Configuration](https://claude.ai/chat/Settings-Configuration) - Customize AkademiTrack to your preferences
