@@ -61,8 +61,8 @@ New to AkademiTrack? Follow these steps:
 
 ## 👥 Contributors
 
-- **Andreas Nilsen** [@CyberNilsen](https://github.com/CyberNilsen)]
-- **Mathias Hansen** [@CyberHansen](https://github.com/CyberHansen)]
+- **Andreas Nilsen** [@CyberNilsen](https://github.com/CyberNilsen)
+- **Mathias Hansen** [@CyberHansen](https://github.com/CyberHansen)
 
 ## 📄 License
 
