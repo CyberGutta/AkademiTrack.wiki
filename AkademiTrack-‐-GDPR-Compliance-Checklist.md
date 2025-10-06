@@ -8,17 +8,18 @@
 ## 🔴 PRIORITY 1 - FIX FIRST (Critical before release)
 
 ### 1. ✅ Privacy Policy Consent
-- [ ] Add checkbox on first startup: "I have read and accept the privacy policy"
-- [ ] Add link to privacy policy (open in browser or show in app)
-- [ ] Create fields in Supabase `user_profiles` table:
-  - [ ] `privacy_policy_accepted` (boolean)
-  - [ ] `privacy_policy_accepted_date` (timestamp)
+- [x] Add checkbox on first startup: "I have read and accept the privacy policy"
+- [x] Add link to privacy policy (open in browser or show in app)
+- [x] Create fields in Supabase `user_profiles` table:
+  - [x] `privacy_policy_accepted` (boolean)
+  - [x] `privacy_policy_accepted_date` (timestamp)
   - [ ] `privacy_policy_version` (string, e.g. "1.0")
 - [ ] Block app from starting if user hasn't accepted
+- [x] Block website from starting if user hasn't accepted
 
 ### 2. 📄 Publish Privacy Policy on Website
-- [ ] Create new page: https://akademitrack.no/privacy (or GitHub Pages)
-- [ ] Publish privacy policy (both Norwegian and English)
+- [x] Create new page: https://akademitrack.no/privacy (or GitHub Pages)
+- [x] Publish privacy policy (both Norwegian and English)
 - [ ] Add link in website footer
 - [ ] Add link in app (open in browser)
 - [ ] Add link on GitHub README
