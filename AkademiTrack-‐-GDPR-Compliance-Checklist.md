@@ -26,15 +26,15 @@
 - [ ] Add "Last updated" date that updates automatically
 
 ### 3. 🗑️ Delete Local Data in App
-- [ ] Add "Delete local data" button in Settings
-- [ ] Implement deletion of:
-  - [ ] Encrypted Feide login credentials
-  - [ ] Cookies and tokens
-  - [ ] App settings/preferences
-  - [ ] Cache data
-- [ ] Show confirmation dialog: "Are you sure? You'll need to log in again"
-- [ ] Log out user automatically after deletion
-- [ ] Add option: "Delete account completely" (local AND Supabase)
+- [x] Add "Delete local data" button in Settings
+- [x] Implement deletion of:
+  - [x] Encrypted Feide login credentials
+  - [x] Cookies and tokens
+  - [x] App settings/preferences
+  - [x] Cache data
+- [x] Show confirmation dialog: "Are you sure? You'll need to log in again"
+- [x] Log out user automatically after deletion
+- [x] Add option: "Delete account completely" (local AND Supabase)
 
 ---
 
