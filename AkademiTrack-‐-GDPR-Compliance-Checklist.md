@@ -13,8 +13,8 @@
 - [x] Create fields in Supabase `user_profiles` table:
   - [x] `privacy_policy_accepted` (boolean)
   - [x] `privacy_policy_accepted_date` (timestamp)
-  - [ ] `privacy_policy_version` (string, e.g. "1.0")
-- [ ] Block app from starting if user hasn't accepted
+  - [x] `privacy_policy_version` (string, e.g. "1.0")
+- [x] Block app from starting if user hasn't accepted
 - [x] Block website from starting if user hasn't accepted
 
 ### 2. 📄 Publish Privacy Policy on Website
