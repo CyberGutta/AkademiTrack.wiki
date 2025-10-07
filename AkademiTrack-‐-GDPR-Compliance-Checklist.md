@@ -50,15 +50,15 @@
 - [ ] Implement notification system to all users when policy is updated
 
 ### 5. 🗂️ Data Export (Data Portability)
-- [ ] Add "Export my data" button in Settings
-- [ ] Collect data from:
-  - [ ] All registration history from `stu_registrations`
-  - [ ] Profile data from `user_profiles`
+- [x] Add "Export my data" button in Settings
+- [x] Collect data from:
+  - [x] All registration history from `stu_registrations`
+  - [ x Profile data from `user_profiles`
   - [ ] Leaderboard statistics
-  - [ ] Timestamps for all activities
-- [ ] Implement export as JSON or CSV file
+  - [x] Timestamps for all activities
+- [x] Implement export as JSON or CSV file
 - [ ] Let user choose storage location
-- [ ] Show confirmation: "Your data has been exported to [path]"
+- [x] Show confirmation: "Your data has been exported to [path]"
 
 ### 6. ✏️ Edit All User Data
 - [ ] Add "Edit profile" page in Settings
