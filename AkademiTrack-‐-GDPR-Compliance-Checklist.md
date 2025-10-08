@@ -53,7 +53,7 @@
 - [x] Add "Export my data" button in Settings
 - [x] Collect data from:
   - [x] All registration history from `stu_registrations`
-  - [ x Profile data from `user_profiles`
+  - [x] Profile data from `user_profiles`
   - [ ] Leaderboard statistics
   - [x] Timestamps for all activities
 - [x] Implement export as JSON or CSV file
