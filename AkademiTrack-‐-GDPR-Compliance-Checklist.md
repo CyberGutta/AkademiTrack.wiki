@@ -20,7 +20,7 @@
 ### 2. 📄 Publish Privacy Policy on Website
 - [x] Create new page: https://akademitrack.no/privacy (or GitHub Pages)
 - [x] Publish privacy policy (both Norwegian and English)
-- [ ] Add link in website footer
+- [x] Add link in website footer
 - [ ] Add link in app (open in browser)
 - [ ] Add link on GitHub README
 - [x] Add "Last updated" date that updates automatically
