@@ -23,7 +23,7 @@
 - [ ] Add link in website footer
 - [ ] Add link in app (open in browser)
 - [ ] Add link on GitHub README
-- [ ] Add "Last updated" date that updates automatically
+- [x] Add "Last updated" date that updates automatically
 
 ### 3. 🗑️ Delete Local Data in App
 - [x] Add "Delete local data" button in Settings
@@ -41,13 +41,13 @@
 ## 🟡 PRIORITY 2 - FIX MEDIUM (Important, but can wait)
 
 ### 4. 🔄 Privacy Policy Updates
-- [ ] Define current version number in app (e.g. `CURRENT_PRIVACY_VERSION = "1.0"`)
-- [ ] Implement version control on startup
-- [ ] Show popup with "Privacy policy has been updated" when necessary
-- [ ] Show changelog with changes
-- [ ] Require new acceptance when policy is updated
-- [ ] Update version number and date in database
-- [ ] Implement notification system to all users when policy is updated
+- [x] Define current version number in app (e.g. `CURRENT_PRIVACY_VERSION = "1.0"`)
+- [x] Implement version control on startup
+- [x] Show popup with "Privacy policy has been updated" when necessary
+- [x] Show changelog with changes
+- [x] Require new acceptance when policy is updated
+- [x] Update version number and date in database
+- [x] Implement notification system to all users when policy is updated
 
 ### 5. 🗂️ Data Export (Data Portability)
 - [x] Add "Export my data" button in Settings
@@ -57,16 +57,15 @@
   - [ ] Leaderboard statistics
   - [x] Timestamps for all activities
 - [x] Implement export as JSON or CSV file
-- [ ] Let user choose storage location
 - [x] Show confirmation: "Your data has been exported to [path]"
 
 ### 6. ✏️ Edit All User Data
-- [ ] Add "Edit profile" page in Settings
-- [ ] Let users change/update Feide username
-- [ ] Let users change/update Feide password
-- [ ] Implement ability to change profile picture (if relevant)
-- [ ] Implement ability to change display name (if relevant)
-- [ ] Add "Report error" button for registration data
+- [x] Add "Edit profile" page in Settings
+- [x] Let users change/update Feide username
+- [x] Let users change/update Feide password
+- [ ] Implement ability to change profile picture (dont have yet)
+- [x] Implement ability to change display name
+- [x] Add "Report error" button for registration data
 
 ---
 
@@ -74,17 +73,17 @@
 
 ### 7. ⏸️ Pause Data Processing (Restriction)
 **Simple version:**
-- [ ] Add "Pause automatic registration" toggle in Settings
-- [ ] Stop all automatic registration when paused
-- [ ] Stop data fetching from iSkole.net when paused
-- [ ] Show notice: "Automatic registration is paused"
+- [x] Add "Pause automatic registration" toggle in Settings
+- [x] Stop all automatic registration when paused
+- [x] Stop data fetching from iSkole.net when paused
+- [x] Show notice: "Automatic registration is paused"
 - [ ] Save status in database: `data_processing_paused` (boolean)
-- [ ] Let users reactivate anytime
+- [x] Let users reactivate anytime
 
 ### 8. 🗑️ Delete Data on Uninstallation
 **Option 1 - "Prepare for uninstallation":**
 - [ ] Add "Prepare for uninstallation" button
-- [ ] Delete all local data on click
+- [x] Delete all local data on click
 - [ ] Show message: "You can now safely uninstall the app"
 - [ ] Add link to uninstallation instructions
 
@@ -97,8 +96,8 @@
 
 - [ ] Create `/terms` page for terms of service
 - [ ] Create `/contact` page for privacy inquiries
-- [ ] Create changelog for privacy policy
-- [ ] Implement admin panel to approve/correct registrations
+- [x] Create changelog for privacy policy
+- [x] Implement admin panel to approve/correct registrations
 - [ ] Implement inactivity check on server (6 months)
 - [ ] Send email to inactive users: "Do you want to keep your account?"
 - [ ] Automatic deletion after 30 days without response
