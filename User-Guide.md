@@ -99,27 +99,27 @@ To stop automation before it completes:
 
 ## Understanding Status Messages
 
-### Info Messages (Blue)
+### Info Messages
 Normal operation messages:
 - Login successful
 - Schedule fetched
 - Session found
 - Registration completed
 
-### Warning Messages (Yellow)
+### Warning Messages
 Important notices that don't prevent operation:
 - STU session has conflict with another class
 - Session skipped due to overlap
 - Registration window not yet open
 
-### Error Messages (Red)
+### Error Messages
 Problems that may require attention:
 - Login failed
 - Network connection lost
 - Unable to fetch schedule
 - Registration failed
 
-### Debug Messages (Gray)
+### Debug Messages
 Detailed technical information (only visible if "Detaljert logging" is enabled):
 - API requests and responses
 - Internal processing steps
