@@ -55,8 +55,8 @@ New to AkademiTrack? Follow these steps:
 
 ## 🆘 Need Help?
 
-- Check the **[Troubleshooting](https://claude.ai/chat/Troubleshooting)** page
-- Visit the **[FAQ](https://claude.ai/chat/FAQ)** page
+- Check the **[Troubleshooting](https://github.com/CyberGutta/AkademiTrack/wiki/Troubleshooting)** page
+- Visit the **[FAQ](https://github.com/CyberGutta/AkademiTrack/wiki/FAQ)** page
 - [Create an issue](https://github.com/CyberGutta/AkademiTrack/issues) on GitHub
 - Contact the developers directly
 
