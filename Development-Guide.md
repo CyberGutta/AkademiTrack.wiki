@@ -151,7 +151,7 @@ AkademiTrack uses the MVVM (Model-View-ViewModel) pattern:
 
 **Update System**
 - Velopack integration
-- Automatic update checks (every 30 minutes)
+- Automatic update checks (every 10 minutes)
 - Background downloads
 - Automatic installation and restart
 
