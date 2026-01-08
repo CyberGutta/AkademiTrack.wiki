@@ -14,6 +14,8 @@ This guide is for developers who want to contribute to AkademiTrack or understan
 - **Update System:** Velopack
 
 **Project Structure:**
+- `Services/` - Program services
+- `Services/Interfaces` - Program interfaces
 - `Views/` - Avalonia AXAML UI views
 - `ViewModels/` - MVVM view models
 - `Assets/` - Images, icons, resources
