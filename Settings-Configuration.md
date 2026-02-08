@@ -9,9 +9,9 @@ To open the settings window:
 1. Click the "Innstillinger" (Settings) button in the main window
 2. The settings window will open with multiple configuration sections
 
-## General Settings (Generelt)
+## General Settings
 
-### Vis aktivitetslogg (Show Activity Log)
+### Show Activity Log
 
 **What it does:** Shows or hides the activity log panel in the main window.
 
@@ -23,7 +23,7 @@ To open the settings window:
 - Enable if you want to monitor what AkademiTrack is doing
 - Disable if you prefer a cleaner interface and trust the notifications
 
-### Detaljert logging (Detailed Logging)
+### Detailed Logging
 
 **What it does:** Enables DEBUG-level log messages for troubleshooting.
 
@@ -42,7 +42,7 @@ To open the settings window:
 - Internal timing calculations
 - Step-by-step processing information
 
-### Start med system (Start with System)
+### Start with System
 
 **What it does:** Automatically launches AkademiTrack when your computer starts.
 
@@ -52,14 +52,14 @@ To open the settings window:
 
 **When to use:**
 - Enable for fully automated attendance registration
-- Combine with "Auto-start automatisering" for hands-off operation
+- Combine with "Auto-start Automation" for hands-off operation
 - Disable if you only want to use AkademiTrack occasionally
 
 **Note:** Currently not working on Linux (known issue).
 
-## Automation Settings (Automatisering)
+## Automation Settings
 
-### Auto-start automatisering (Auto-start Automation)
+### Auto-start Automation
 
 **What it does:** Automatically starts attendance monitoring when AkademiTrack launches.
 
@@ -69,7 +69,7 @@ To open the settings window:
 
 **When to use:**
 - Enable for completely hands-off operation
-- Great when combined with "Start med system"
+- Great when combined with "Start with System"
 - Disable if you want manual control over when monitoring begins
 
 **How it works:**
@@ -77,7 +77,7 @@ To open the settings window:
 - No need to click any buttons
 - Perfect for "set it and forget it" usage
 
-### Lagrede innloggingsopplysninger (Saved Login Credentials)
+### Saved Login Credentials
 
 **What it does:** Manage your stored Feide username, password, and school.
 
@@ -99,43 +99,6 @@ To open the settings window:
 
 **Security note:** All credentials are encrypted before storage.
 
-## Update Settings (Oppdateringer)
-
-### Automatiske oppdateringssjekker (Automatic Update Checks)
-
-**What it does:** AkademiTrack checks for new versions every 30 minutes while running.
-
-**Options:**
-- This is automatic and cannot be disabled
-- Checks happen in the background
-- You'll be notified when updates are available
-
-### Sjekk etter oppdateringer (Check for Updates)
-
-**What it does:** Manually check if a new version is available.
-
-**How to use:**
-1. Click "Sjekk etter oppdateringer"
-2. AkademiTrack queries GitHub for the latest release
-3. Results are displayed immediately
-
-**Possible results:**
-- "Du har den nyeste versjonen" (You have the latest version)
-- "Ny versjon tilgjengelig: vX.X.X" (New version available: vX.X.X)
-
-### Last ned og installer (Download and Install)
-
-**What it does:** Downloads and installs the latest version of AkademiTrack.
-
-**How it works:**
-1. Click "Last ned og installer"
-2. Update downloads in the background
-3. Progress is shown
-4. Application restarts automatically with new version
-5. Your settings and credentials are preserved
-
-**Note:** Requires internet connection and may take a few minutes.
-
 ## Saving Settings
 
 **Auto-save:** Most settings are saved automatically when changed.
@@ -153,10 +116,10 @@ To open the settings window:
 
 Perfect for "set it and forget it" operation:
 
-- ✅ Start med system: Enabled
-- ✅ Auto-start automatisering: Enabled
-- ✅ Vis aktivitetslogg: Disabled (cleaner interface)
-- ✅ Detaljert logging: Disabled
+- ✅ Start with System: Enabled
+- ✅ Auto-start Automation: Enabled
+- ✅ Show Activity Log: Disabled (cleaner interface)
+- ✅ Detailed Logging: Disabled
 
 **Result:** App starts with your computer, begins monitoring automatically, minimal interface.
 
@@ -164,10 +127,10 @@ Perfect for "set it and forget it" operation:
 
 For those who want visibility and control:
 
-- ✅ Start med system: Disabled (manual launch)
-- ✅ Auto-start automatisering: Disabled (manual start)
-- ✅ Vis aktivitetslogg: Enabled
-- ✅ Detaljert logging: Enabled
+- ✅ Start with System: Disabled (manual launch)
+- ✅ Auto-start Automation: Disabled (manual start)
+- ✅ Show Activity Log: Enabled
+- ✅ Detailed Logging: Enabled
 
 **Result:** Full control, maximum visibility into operations, manual control over everything.
 
@@ -175,8 +138,8 @@ For those who want visibility and control:
 
 When diagnosing issues:
 
-- ✅ Vis aktivitetslogg: Enabled
-- ✅ Detaljert logging: Enabled
+- ✅ Show Activity Log: Enabled
+- ✅ Detailed Logging: Enabled
 - Check logs carefully for error messages
 
 **Result:** Maximum information for identifying problems.
@@ -185,10 +148,10 @@ When diagnosing issues:
 
 Balanced configuration:
 
-- ✅ Start med system: Disabled
-- ✅ Auto-start automatisering: Disabled
-- ✅ Vis aktivitetslogg: Enabled
-- ✅ Detaljert logging: Disabled
+- ✅ Start with System: Disabled
+- ✅ Auto-start Automation: Disabled
+- ✅ Show Activity Log: Enabled
+- ✅ Detailed Logging: Disabled
 
 **Result:** You launch the app when needed, click to start, can see what's happening, not overwhelmed with details.
 
@@ -240,7 +203,7 @@ Some settings can be manually edited in the `settings.json` file:
 5. Relaunch AkademiTrack
 
 **Common manual edits:**
-- Adjusting update check intervals
+- Adjusting monitoring intervals
 - Modifying notification durations
 - Changing log retention periods
 
