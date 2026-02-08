@@ -141,9 +141,6 @@ No, AkademiTrack requires internet connection to communicate with iSkole servers
 
 ## Updates and Development
 
-### How do I update AkademiTrack?
-AkademiTrack checks for updates automatically. When available, you'll get a notification. Click it and follow prompts, or go to Settings → Updates.
-
 ### How often are updates released?
 Updates are released as needed for bug fixes and new features. No fixed schedule.
 
