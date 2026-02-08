@@ -48,10 +48,7 @@ New to AkademiTrack? Follow these steps:
 
 ## ⚠️ Current Version
 
-**Version 1.1.0** - Released app. Please report any bugs or issues!
-
-### Known Issues
-- **Linux Auto-Start Bug** - Auto-start functionality doesn't work on Linux (fix coming soon)
+**Version 1.2.0** - Released app. Please report any bugs or issues!
 
 ## 🆘 Need Help?
 
