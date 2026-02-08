@@ -85,6 +85,7 @@ Double-click the `.pkg` file and follow the installation wizard. The app will be
 If macOS blocks the app, open Terminal and run:
 ```bash
 xattr -cr /Applications/AkademiTrack.app
+```
 
 **Step 4: Launch Open AkademiTrack from your Applications folder or Launchpad.
 
