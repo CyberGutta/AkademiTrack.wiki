@@ -5,12 +5,14 @@ This guide explains all available settings in AkademiTrack and how to customize 
 ## Accessing Settings
 
 To open the settings window:
+
 1. Click the "Innstillinger" (Settings) button in the main window
 2. The settings window will open with multiple configuration sections
 
 ## General Settings (Generelt)
 
 ### Vis aktivitetslogg (Show Activity Log)
+
 **What it does:** Shows or hides the activity log panel in the main window.
 
 **Options:**
@@ -22,6 +24,7 @@ To open the settings window:
 - Disable if you prefer a cleaner interface and trust the notifications
 
 ### Detaljert logging (Detailed Logging)
+
 **What it does:** Enables DEBUG-level log messages for troubleshooting.
 
 **Options:**
@@ -40,6 +43,7 @@ To open the settings window:
 - Step-by-step processing information
 
 ### Start med system (Start with System)
+
 **What it does:** Automatically launches AkademiTrack when your computer starts.
 
 **Options:**
@@ -56,6 +60,7 @@ To open the settings window:
 ## Automation Settings (Automatisering)
 
 ### Auto-start automatisering (Auto-start Automation)
+
 **What it does:** Automatically starts attendance monitoring when AkademiTrack launches.
 
 **Options:**
@@ -73,6 +78,7 @@ To open the settings window:
 - Perfect for "set it and forget it" usage
 
 ### Lagrede innloggingsopplysninger (Saved Login Credentials)
+
 **What it does:** Manage your stored Feide username, password, and school.
 
 **Options:**
@@ -96,6 +102,7 @@ To open the settings window:
 ## Update Settings (Oppdateringer)
 
 ### Automatiske oppdateringssjekker (Automatic Update Checks)
+
 **What it does:** AkademiTrack checks for new versions every 30 minutes while running.
 
 **Options:**
@@ -104,6 +111,7 @@ To open the settings window:
 - You'll be notified when updates are available
 
 ### Sjekk etter oppdateringer (Check for Updates)
+
 **What it does:** Manually check if a new version is available.
 
 **How to use:**
@@ -116,6 +124,7 @@ To open the settings window:
 - "Ny versjon tilgjengelig: vX.X.X" (New version available: vX.X.X)
 
 ### Last ned og installer (Download and Install)
+
 **What it does:** Downloads and installs the latest version of AkademiTrack.
 
 **How it works:**
@@ -141,7 +150,9 @@ To open the settings window:
 ## Recommended Configurations
 
 ### For Hands-Off Users
+
 Perfect for "set it and forget it" operation:
+
 - ✅ Start med system: Enabled
 - ✅ Auto-start automatisering: Enabled
 - ✅ Vis aktivitetslogg: Disabled (cleaner interface)
@@ -150,7 +161,9 @@ Perfect for "set it and forget it" operation:
 **Result:** App starts with your computer, begins monitoring automatically, minimal interface.
 
 ### For Power Users
+
 For those who want visibility and control:
+
 - ✅ Start med system: Disabled (manual launch)
 - ✅ Auto-start automatisering: Disabled (manual start)
 - ✅ Vis aktivitetslogg: Enabled
@@ -159,7 +172,9 @@ For those who want visibility and control:
 **Result:** Full control, maximum visibility into operations, manual control over everything.
 
 ### For Troubleshooting
+
 When diagnosing issues:
+
 - ✅ Vis aktivitetslogg: Enabled
 - ✅ Detaljert logging: Enabled
 - Check logs carefully for error messages
@@ -167,7 +182,9 @@ When diagnosing issues:
 **Result:** Maximum information for identifying problems.
 
 ### For Normal Daily Use (Default)
+
 Balanced configuration:
+
 - ✅ Start med system: Disabled
 - ✅ Auto-start automatisering: Disabled
 - ✅ Vis aktivitetslogg: Enabled
@@ -243,7 +260,8 @@ Now that you've configured AkademiTrack to your preferences:
 
 If you have questions about settings:
 
-- Check the FAQ page
-- Visit the Troubleshooting page
-- Create an issue on GitHub
-- Contact the developers directly
+- Check the [FAQ](https://github.com/CyberGutta/AkademiTrack/wiki/FAQ) page
+- Visit the [Troubleshooting](https://github.com/CyberGutta/AkademiTrack/wiki/Troubleshooting) page
+- Create an [issue on GitHub](https://github.com/CyberGutta/AkademiTrack/issues)
+- **Email:** cyberbrothershq@gmail.com
+- **Website:** [cybergutta.github.io/AkademietTrack](https://cybergutta.github.io/AkademietTrack)
