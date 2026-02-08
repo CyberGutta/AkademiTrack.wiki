@@ -14,7 +14,7 @@ No, AkademiTrack is not an official Akademiet or iSkole product. It's created by
 Yes, AkademiTrack is completely free and open source. You can view the source code on GitHub.
 
 ### Which schools are supported?
-AkademiTrack supports all Akademiet schools in Norway that use the iSkole system for attendance registration.
+AkademiTrack only supports Akademiet Drammen AS
 
 ### Does AkademiTrack work for other types of classes?
 No, AkademiTrack is specifically designed for STU sessions only. It will not register attendance for regular classes, lectures, or other session types.
