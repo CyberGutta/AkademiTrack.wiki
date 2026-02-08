@@ -1,255 +1,282 @@
-# User Guide
+# Installation Guide
 
-This guide will teach you how to use AkademiTrack to automatically register your STU attendance.
+This guide will help you install AkademiTrack on Windows, macOS, or Linux.
 
-## Getting Started
+## System Requirements
 
-Before using AkademiTrack, make sure you've completed the First Time Setup to configure your Feide credentials.
+Before installing, make sure your system meets these requirements:
 
-## Main Window Overview
+- **Operating System:** Windows 10/11, macOS 10.15+, or Linux (Ubuntu 20.04+, Fedora 35+, or similar)
+- **.NET Runtime:** .NET 9.0 (included in installers)
+- **Internet Connection:** Stable internet connection required
+- **Storage:** ~200 MB free space
+- **Browser:** ChromeDriver (automatically managed by WebDriverManager)
+- **Account:** Valid iSkole account at an Akademiet school
 
-<img width="692" height="493" alt="AkademiTrack Interface" src="https://github.com/user-attachments/assets/4faf453d-bf21-4028-864d-e1cfb04056b5" />
+## Download AkademiTrack
 
+Download the latest version from the releases page:
 
-When you open AkademiTrack, you'll see:
+**Latest Release:** https://github.com/CyberGutta/AkademiTrack/releases/latest
 
-- **AkademiTrack** - Application title with your school name
-- **Start automatisering** - Button to begin monitoring
-- **Stopp automatisering** - Button to stop monitoring (appears when running)
-- **Innstillinger** - Settings button
-- **Gjeldende status** - Current status display showing what the application is doing
-- **Activity Log** - Scrollable log of all actions (if enabled in settings)
+Choose the file for your operating system:
 
-## Starting Automation
-
-### Manual Start
-
-1. Open AkademiTrack
-2. Click "Start automatisering" (Start Automation)
-3. The application will:
-   - Log in to iSkole using your saved credentials
-   - Fetch today's schedule
-   - Find all STU sessions for today
-   - Check for conflicts with other classes
-   - Begin monitoring registration windows
-
-### Auto-Start (Optional)
-
-Enable auto-start in Settings to have automation begin automatically when you launch AkademiTrack:
-
-1. Click "Innstillinger"
-2. Go to "Automatisering" section
-3. Enable "Auto-start automatisering"
-4. Save settings
-
-Now automation will start immediately when you open the app.
-
-## What Happens During Automation
-
-### Phase 1: Authentication
-AkademiTrack logs in to iSkole using your Feide credentials. You'll see status updates like:
-- "Logger inn..." (Logging in...)
-- "Innlogging vellykket" (Login successful)
-
-### Phase 2: Schedule Fetching
-The application retrieves your schedule for today:
-- "Henter timeplan..." (Fetching schedule...)
-- "Timeplan hentet" (Schedule fetched)
-
-### Phase 3: STU Session Detection
-AkademiTrack identifies STU sessions:
-- "Fant X STU-økter for i dag" (Found X STU sessions for today)
-- Lists each session with time and details
-
-### Phase 4: Conflict Checking
-The application checks if STU sessions overlap with other classes:
-- "Sjekker for konflikter..." (Checking for conflicts...)
-- "STU-økt overlapper med [Fag] - hopper over" (STU session overlaps with [Subject] - skipping)
-- Sessions with conflicts are automatically skipped to avoid issues
-
-### Phase 5: Registration Window Monitoring
-For each valid STU session, AkademiTrack:
-- Calculates when the registration window opens
-- Waits until the window is available
-- "Venter på registreringsvindu for [Økt]..." (Waiting for registration window for [Session]...)
-
-### Phase 6: Automatic Registration
-When a registration window opens:
-- "Registreringsvindu åpnet for [Økt]" (Registration window opened for [Session])
-- "Registrerer oppmøte..." (Registering attendance...)
-- "Oppmøte registrert!" (Attendance registered!)
-- System notification appears confirming registration
-
-### Phase 7: Completion
-Once all sessions are handled:
-- "Alle økter for i dag er behandlet" (All sessions for today are handled)
-- "Automatisering fullført" (Automation completed)
-- Automation stops automatically
-
-## Stopping Automation
-
-To stop automation before it completes:
-
-1. Click "Stopp automatisering" (Stop Automation)
-2. The application will:
-   - Cancel all pending registrations
-   - Stop monitoring
-   - Return to idle state
-3. You can restart automation anytime by clicking "Start automatisering" again
-
-## Understanding Status Messages
-
-### Info Messages
-Normal operation messages:
-- Login successful
-- Schedule fetched
-- Session found
-- Registration completed
-
-### Warning Messages
-Important notices that don't prevent operation:
-- STU session has conflict with another class
-- Session skipped due to overlap
-- Registration window not yet open
-
-### Error Messages
-Problems that may require attention:
-- Login failed
-- Network connection lost
-- Unable to fetch schedule
-- Registration failed
-
-### Debug Messages
-Detailed technical information (only visible if "Detaljert logging" is enabled):
-- API requests and responses
-- Internal processing steps
-- Timing calculations
-
-## Notifications
-
-AkademiTrack shows system notifications for important events:
-
-**Registration Success**
-- Appears when attendance is successfully registered
-- Shows the session name and time
-- Confirmation that you don't need to do anything
-
-**Automation Complete**
-- Appears when all sessions for the day are handled
-- You can close AkademiTrack or let it run
-
-**Error Notifications**
-- Appear if something goes wrong
-- Check the activity log for details
-- May need to restart automation
-
-## Activity Log
-
-The activity log shows all actions taken by AkademiTrack:
-
-**Viewing the Log**
-- Visible by default in the main window
-- Can be hidden in Settings → Generelt → "Vis aktivitetslogg"
-
-**Log Information**
-Each log entry shows:
-- Timestamp
-- Message type (INFO, WARNING, ERROR, DEBUG)
-- Description of what happened
-
-**Using the Log**
-- Scroll through to see what AkademiTrack has done
-- Useful for troubleshooting issues
-- Can be copied for support requests
-
-## Tips for Best Results
-
-### Run Early in the Day
-Start AkademiTrack when you arrive at school or start your study session. This ensures it's ready when registration windows open.
-
-### Keep App Running
-Don't close AkademiTrack while it's monitoring. It needs to stay open to register attendance automatically.
-
-### Check Notifications
-Pay attention to notifications to confirm registrations are happening successfully.
-
-### Enable Auto-Start
-For a hands-off experience, enable both "Start with system" and "Auto-start automatisering" in settings.
-
-### Monitor on First Use
-Watch the activity log during your first few uses to understand how it works and verify everything is functioning correctly.
-
-### Keep Internet Connected
-AkademiTrack needs continuous internet access to communicate with iSkole.
-
-## Common Scenarios
-
-### Scenario: No STU Sessions Today
-If you start automation and have no STU sessions scheduled:
-- "Ingen STU-økter funnet for i dag" (No STU sessions found for today)
-- Automation stops immediately
-- This is normal - you only need to run it on days with STU
-
-### Scenario: All STU Sessions Have Conflicts
-If all your STU sessions overlap with other classes:
-- Each conflicting session is logged with details
-- "Alle økter har konflikter - ingen registreringer nødvendig" (All sessions have conflicts - no registrations needed)
-- Automation completes without registering anything
-- This is correct behavior - you shouldn't register for conflicting sessions
-
-### Scenario: Mixed Sessions (Some Conflicts, Some Valid)
-- Conflicting sessions are skipped
-- Valid sessions are monitored and registered
-- Each decision is logged clearly
-
-### Scenario: Registration Window Already Passed
-If you start automation after a registration window has closed:
-- "Registreringsvindu har stengt for [Økt]" (Registration window has closed for [Session])
-- That session is skipped
-- Future sessions are still monitored
-
-## Using Multiple Devices
-
-You can install AkademiTrack on multiple devices, but:
-
-- Each device needs its own setup
-- Credentials are not synced between devices
-- Running on multiple devices simultaneously is not recommended
-- Registration may happen multiple times if run on multiple devices
-
-## Updating Your Schedule
-
-AkademiTrack fetches your schedule fresh each day:
-- No need to manually refresh
-- Schedule changes are reflected automatically
-- Stop and restart automation if your schedule changes during the day
-
-## Privacy During Use
-
-While running, AkademiTrack:
-- Only accesses your own iSkole data
-- Only registers attendance for your account
-- Does not interact with other students' data
-- Operates within iSkole's normal usage patterns
+- **Windows:** `AkademiTrack.exe` (standalone) or `AkademiTrack-Setup.exe` (installer) or `AkademiTrack-win-Portable.zip`
+- **macOS:** `AkademiTrack-osx-Setup.pkg` (installer) or `AkademiTrack-{version}-osx-Portable.zip`
+- **Linux:** `AkademiTrack` (standalone binary) or `AkademiTrack-linux-Portable.tar.gz`
 
 ---
+
+## Windows Installation
+
+### Option 1: Standalone Executable (Recommended)
+
+**Step 1: Download**
+
+Download `AkademiTrack.exe` from the releases page.
+
+**Step 2: Run**
+
+Double-click `AkademiTrack.exe` to launch - no installation required!
+
+**Step 3: Windows Defender Warning (if prompted)**
+
+If Windows Defender SmartScreen appears:
+1. Click "More info"
+2. Click "Run anyway"
+
+This happens because the app isn't signed with a Microsoft certificate yet. Your data is safe and the application is open source.
+
+### Option 2: Windows Installer
+
+**Step 1: Download**
+
+Download `AkademiTrack-Setup.exe` from the releases page.
+
+**Step 2: Run Installer**
+
+Double-click the installer and follow the setup wizard.
+
+**Step 3: Launch**
+
+The installer will create desktop shortcuts and start menu entries automatically.
+
+### Option 3: Portable ZIP
+
+**Step 1: Download**
+
+Download `AkademiTrack-win-Portable.zip` from the releases page.
+
+**Step 2: Extract**
+
+Right-click the ZIP file and select "Extract All..." Choose your preferred location (e.g., `C:\Program Files\AkademiTrack` or your Desktop).
+
+**Step 3: Run**
+
+Navigate to the extracted folder and double-click `AkademiTrack.exe`.
+
+### Optional: Create a Shortcut
+
+Right-click `AkademiTrack.exe` and select "Create shortcut". Move the shortcut to your Desktop or taskbar for easy access.
+
+---
+
+## macOS Installation
+
+### Option 1: PKG Installer (Recommended)
+
+**Step 1: Download**
+
+Download `AkademiTrack-osx-Setup.pkg` from the releases page.
+
+**Step 2: Install**
+
+Double-click the `.pkg` file and follow the installation wizard. The app will be installed to `/Applications/AkademiTrack.app`.
+
+**Step 3: Remove Quarantine (if needed)**
+
+If macOS blocks the app, open Terminal and run:
+
+```bash
+xattr -cr /Applications/AkademiTrack.app
+```
+
+**Step 4: Launch
+
+Open AkademiTrack from your Applications folder or Launchpad.
+
+### Option 2: Portable ZIP
+
+**Step 1: Download
+
+Download AkademiTrack-{version}-osx-Portable.zip from the releases page.
+
+**Step 2: Extract
+
+Double-click the ZIP file. It will extract to AkademiTrack.app in your Downloads folder.
+
+**Step 3: Remove Quarantine Attributes
+
+macOS applies quarantine attributes to downloaded applications. You must remove these before running:
+
+Open Terminal (Applications → Utilities → Terminal) and run:
+```
+xattr -cr ~/Downloads/AkademiTrack.app
+```
+If you moved the app to a different location, replace ~/Downloads/ with the actual path.
+
+**Step 4: Move to Applications (Optional)
+
+Drag AkademiTrack.app to your Applications folder for easier access.
+
+**Step 5: Run
+
+Double-click AkademiTrack.app to launch.
+
+Troubleshooting macOS Issues
+"AkademiTrack.app is damaged and can't be opened"
+
+This means you didn't remove the quarantine attributes. Run the xattr command from Step 3.
+
+"AkademiTrack.app can't be opened because it is from an unidentified developer"
+
+Go to System Preferences → Security & Privacy
+Click "Open Anyway" next to the AkademiTrack message
+Or right-click the app and select "Open", then click "Open" in the dialog
+
+## Linux Installation
+
+### Option 1: Standalone Binary (Recommended)
+
+**Step 1: Download**
+
+Download `AkademiTrack` (standalone binary) from the releases page.
+
+**Step 2: Make Executable**
+
+Open a terminal in your Downloads folder and run:
+
+```bash
+chmod +x ./AkademiTrack
+```
+
+Step 3: Run
+
+Launch the application:
+```
+./AkademiTrack
+```
+Option 2: Portable Tarball with System Installation
+Step 1: Download
+
+Download AkademiTrack-linux-Portable.tar.gz from the releases page.
+
+Step 2: Extract
+
+Open a terminal and navigate to your Downloads folder:
+
+```
+cd ~/Downloads
+tar -xzf AkademiTrack-linux-Portable.tar.gz
+```
+Step 3: Install System-Wide (Optional)
+
+To install to /opt/akademitrack with desktop integration:
+
+```
+cd AkademiTrack
+sudo ./install.sh
+```
+After installation, you can:
+
+Run akademitrack from any terminal
+Launch from your application menu
+Step 4: Run Portable (Without Installation)
+
+If you prefer not to install system-wide:
+
+```
+cd AkademiTrack
+chmod +x ./AkademiTrack
+./AkademiTrack
+```
+
+## First Launch
+
+After installation, when you first launch AkademiTrack:
+
+1. The application will open to the First Time Setup screen
+2. Select your Akademiet school from the dropdown
+3. Enter your Feide credentials (email and password)
+4. Click "Lagre og fortsett" (Save and continue)
+5. Your encrypted credentials are now saved for automatic login
+
+---
+
+## Updating AkademiTrack
+
+AkademiTrack uses Velopack for automatic updates and checks for updates automatically every 30 minutes. When an update is available:
+
+1. A notification will appear in the application
+2. Click the notification or go to Settings → Updates
+3. Click "Download and Install"
+4. The application will update and restart automatically
+
+You can also manually check for updates in the Settings window.
+
+---
+
+## Uninstalling AkademiTrack
+
+### Windows
+
+**If installed with installer:**
+1. Go to Settings → Apps → Installed apps
+2. Find AkademiTrack and click Uninstall
+
+**If using portable/standalone:**
+1. Delete the AkademiTrack folder or executable
+2. Delete the data folder: `C:\Users\[YourUsername]\AppData\Local\AkademiTrack`
+
+### macOS
+
+**If installed with PKG:**
+1. Delete `/Applications/AkademiTrack.app`
+2. Delete the LaunchAgent: `~/Library/LaunchAgents/com.CyberBrothers.akademitrack.plist`
+3. Delete the data folder: `~/Library/Application Support/AkademiTrack`
+
+**If using portable:**
+1. Delete `AkademiTrack.app` from wherever you placed it
+2. Delete the data folder: `~/Library/Application Support/AkademiTrack`
+
+### Linux
+
+**If installed with install.sh:**
+
+```bash
+sudo rm -rf /opt/akademitrack
+sudo rm /usr/share/applications/akademitrack.desktop
+sudo rm /usr/local/bin/akademitrack
+```
+
+## If using portable/standalone:
+
+1. Delete the AkademiTrack folder or binary
+2. Delete the data folder: ~/.config/AkademiTrack
+3. Remove the desktop entry (if created): rm ~/.local/share/applications/akademitrack.desktop
 
 ## Next Steps
+Now that AkademiTrack is installed:
 
-Now that you know how to use AkademiTrack:
-
-- Explore Settings & Configuration for customization options
-- Check Troubleshooting if you encounter any issues
-- Visit FAQ for answers to common questions
-
----
+1. Complete the First Time Setup to configure your credentials
+2. Read the User Guide to learn how to use all features
+3. Check out Settings & Configuration to customize your experience
 
 ## Need Help?
 
-If something isn't working as expected:
+If you encounter any issues during installation:
 
-- Check the activity log for error messages
-- Visit the Troubleshooting page
-- Check the FAQ page
-- Create an issue on GitHub
-- Contact the developers directly
+- Check the [Troubleshooting](https://github.com/CyberGutta/AkademiTrack/wiki/Troubleshooting) page
+- Create an [issue on GitHub](https://github.com/CyberGutta/AkademiTrack/issues)
+- **Email:** cyberbrothershq@gmail.com
+- **Website:** [cybergutta.github.io/AkademietTrack](https://cybergutta.github.io/AkademietTrack)
