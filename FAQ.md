@@ -30,7 +30,7 @@ No, AkademiTrack is a standalone application. Just download and run. On some sys
 Yes, you can install AkademiTrack on as many devices as you want. Each device will need its own setup with your Feide credentials.
 
 ### How much disk space does it need?
-AkademiTrack requires approximately 50-100 MB of disk space, including room for logs.
+AkademiTrack requires approximately 100-200 MB of disk space, including room for logs.
 
 ### Can I run it from a USB drive?
 Yes, AkademiTrack is portable. However, settings and credentials will be stored on each computer you use, not on the USB drive.
