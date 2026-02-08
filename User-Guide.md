@@ -37,7 +37,7 @@ Download `AkademiTrack.exe` from the releases page.
 
 **Step 2: Run**
 
-Double-click `AkademiTrack.exe` to launch - no installation required!
+- Double-click `AkademiTrack.exe` to launch - no installation required!
 
 **Step 3: Windows Defender Warning (if prompted)**
 
