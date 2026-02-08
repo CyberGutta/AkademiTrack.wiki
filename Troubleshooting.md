@@ -8,9 +8,9 @@ Before diving into specific issues, try these general steps:
 
 1. **Restart AkademiTrack** - Close completely and relaunch
 2. **Check internet connection** - Ensure you have stable internet
-3. **Enable detailed logging** - Go to Settings → Enable "Detaljert logging"
+3. **Enable detailed logging** - Go to Settings → Enable "Detailed Logging"
 4. **Check the activity log** - Look for error messages
-5. **Update to latest version** - Settings → Check for updates
+5. **Verify credentials** - Ensure your Feide login information is correct
 
 ---
 
@@ -28,7 +28,7 @@ Before diving into specific issues, try these general steps:
 1. Verify your credentials by logging into iSkole directly in a web browser
 2. Check that you entered your full email address as username
 3. Make sure you selected the correct school from the dropdown
-4. Try changing your password in Settings → Automatisering
+4. Try changing your password in Settings → Automation
 5. Contact your school IT support if account is locked
 
 ### Problem: "Connection timeout" during login
@@ -126,7 +126,7 @@ Before diving into specific issues, try these general steps:
 - Application error
 
 **Solutions:**
-1. Check if credentials are saved (Settings → Automatisering)
+1. Check if credentials are saved (Settings → Automation)
 2. Look for status messages indicating it's already running
 3. Restart AkademiTrack
 4. Check activity log for error messages
@@ -139,7 +139,7 @@ Before diving into specific issues, try these general steps:
 - Known issue on Linux
 
 **Solutions:**
-1. Check Settings → Automatisering → "Auto-start automatisering" is enabled
+1. Check Settings → Automation → "Auto-start Automation" is enabled
 2. Verify credentials are saved
 3. On Linux: This is a known bug (see Known Issues below)
 4. On Windows/macOS: Restart the app to test
@@ -180,38 +180,9 @@ Before diving into specific issues, try these general steps:
 - Multiple events happening simultaneously
 
 **Solutions:**
-1. Disable "Detaljert logging" in settings
+1. Disable "Detailed Logging" in settings
 2. This is normal behavior - each registration triggers a notification
 3. Notifications will stop when automation completes
-
----
-
-## Update Issues
-
-### Problem: "Update failed" or download won't start
-
-**Possible causes:**
-- Network connectivity issues
-- GitHub servers down
-- Insufficient disk space
-
-**Solutions:**
-1. Check internet connection
-2. Ensure you have enough free disk space (at least 200 MB)
-3. Try manual update from GitHub releases page
-4. Wait and try again later if GitHub is having issues
-
-### Problem: Update completed but still shows old version
-
-**Possible causes:**
-- Application didn't restart properly
-- Update didn't install correctly
-
-**Solutions:**
-1. Close AkademiTrack completely
-2. Manually launch the application again
-3. Check Settings → About for current version
-4. If still old version, download manually from GitHub
 
 ---
 
@@ -234,7 +205,7 @@ Before diving into specific issues, try these general steps:
 
 **Possible causes:**
 - Active monitoring of multiple sessions
-- Update checking in progress
+- Browser automation in progress
 - This is usually temporary
 
 **Solutions:**
@@ -261,7 +232,7 @@ Before diving into specific issues, try these general steps:
 **Solution:**
 1. Right-click AkademiTrack.exe → Properties
 2. Check "Unblock" if present
-3. Install .NET runtime if prompted
+3. Install .NET 9.0 runtime if prompted
 
 ### macOS Issues
 
@@ -297,9 +268,10 @@ Before diving into specific issues, try these general steps:
 
 ## Known Issues
 
-Current known issues in version 1.0.0:
+Current known issues in version 1.2.0:
 
 ### Linux Auto-Start Bug
+
 **Issue:** "Start with system" feature doesn't work on Linux
 
 **Status:** Will be fixed in a future update
@@ -341,14 +313,18 @@ Current known issues in version 1.0.0:
 If your issue isn't covered here:
 
 ### 1. Check the Activity Log
+
 Enable detailed logging and look for specific error messages.
 
 ### 2. Search Existing Issues
-Visit GitHub Issues to see if others have reported the same problem.
+
+Visit [GitHub Issues](https://github.com/CyberGutta/AkademiTrack/issues) to see if others have reported the same problem.
 
 ### 3. Create a New Issue
+
 If your problem is new:
-1. Go to GitHub Issues
+
+1. Go to [GitHub Issues](https://github.com/CyberGutta/AkademiTrack/issues)
 2. Click "New Issue"
 3. Describe the problem clearly
 4. Include:
@@ -359,10 +335,13 @@ If your problem is new:
    - Screenshots if applicable
 
 ### 4. Contact Developers
-- Andreas Nilsen: @CyberNilsen
-- Mathias Hansen: @CyberHansen
+
+- **Email:** cyberbrothershq@gmail.com
+- **Website:** [cybergutta.github.io/AkademietTrack](https://cybergutta.github.io/AkademietTrack)
+- **GitHub:** [@CyberNilsen](https://github.com/CyberNilsen) and [@CyberHansen](https://github.com/CyberHansen)
 
 ### What to Include in Bug Reports
+
 - Operating system and version
 - AkademiTrack version
 - Detailed description of the issue
@@ -377,13 +356,22 @@ If your problem is new:
 
 To gather diagnostic information for support:
 
-1. Enable "Detaljert logging" in Settings
+1. Enable "Detailed Logging" in Settings
 2. Reproduce the issue
 3. Copy the activity log
 4. Note your:
    - OS and version
-   - AkademiTrack version (Settings → About)
+   - AkademiTrack version (check Settings or About)
    - When the issue started
    - What you were doing when it happened
 
 This information helps developers fix issues quickly.
+
+---
+
+## Additional Resources
+
+- [Installation Guide](https://github.com/CyberGutta/AkademiTrack/wiki/Installation-Guide)
+- [User Guide](https://github.com/CyberGutta/AkademiTrack/wiki/User-Guide)
+- [Settings & Configuration](https://github.com/CyberGutta/AkademiTrack/wiki/Settings-Configuration)
+- [FAQ](https://github.com/CyberGutta/AkademiTrack/wiki/FAQ)
