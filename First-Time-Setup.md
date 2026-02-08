@@ -1,152 +1,267 @@
-# First Time Setup
+# Installation Guide
 
-When you launch AkademiTrack for the first time, you'll need to configure your Feide login credentials. This guide will walk you through the setup process.
+This guide will help you install AkademiTrack on Windows, macOS, or Linux.
 
-## What You'll Need
+## System Requirements
 
-Before starting, make sure you have:
-- Your Feide username (usually your school email address)
-- Your Feide password
-- The name of your Akademiet school
+Before installing, make sure your system meets these requirements:
 
-## Setup Process
+- **Operating System:** Windows 10/11, macOS 10.15+, or Linux (Ubuntu 20.04+, Fedora 35+, or similar)
+- **.NET Runtime:** .NET 9.0 (included in installers)
+- **Internet Connection:** Stable internet connection required
+- **Storage:** ~200 MB free space
+- **Browser:** ChromeDriver (automatically managed by WebDriverManager)
+- **Account:** Valid iSkole account at an Akademiet school
 
-### Step 1: Launch AkademiTrack
+## Download AkademiTrack
 
-When you first open AkademiTrack, you'll see the "Feide Pålogging" (Feide Login) window.
+Download the latest version from the releases page:
 
-<img width="444" height="496" alt="Feide login screen" src="https://github.com/user-attachments/assets/e34273d1-6bb7-4494-8b67-df9b70349c3d" />
+**Latest Release:** https://github.com/CyberGutta/AkademiTrack/releases/latest
 
-### Step 2: Select Your School
+Choose the file for your operating system:
 
-1. Click on the "Skolenavn" (School name) dropdown menu
-2. Select your Akademiet school from the list
-
-Available schools include:
-- Akademiet Drammen Sundland
-- Akademiet Oslo
-- And other Akademiet locations
-
-### Step 3: Enter Your Feide Username
-
-1. In the "Feide Brukernavn" (Feide Username) field
-2. Enter your full Feide email address
-3. Format: `fornavn.etternavn@skole.akademiet.no`
-
-Example: `ola.nordmann@skole.akademiet.no`
-
-### Step 4: Enter Your Feide Password
-
-1. In the password field (below the username)
-2. Type your Feide password
-3. The password will be hidden as you type for security
-
-### Step 5: Save Your Credentials
-
-1. Click the "Lagre og fortsett" (Save and continue) button
-2. Your credentials will be encrypted and stored securely on your device
-3. AkademiTrack will validate your login information
-
-### Step 6: Setup Complete
-
-Once your credentials are saved:
-- The Feide login window will close
-- You'll be taken to the main AkademiTrack window
-- Your credentials are now saved for future use
-- AkademiTrack will automatically log in for you going forward
-
-## Security Information
-
-Your login credentials are protected in multiple ways:
-
-**Encryption**
-- All credentials are encrypted before being stored
-- Encryption uses industry-standard methods
-- Your password is never stored in plain text
-
-**Local Storage Only**
-- Credentials are stored only on your device
-- No data is sent to external servers
-- The developers cannot access your login information
-
-**Secure Authentication**
-- AkademiTrack uses the official Feide authentication system
-- Your credentials are sent directly to Feide's servers
-- The same login method used by iSkole
-
-## Changing Your Credentials
-
-If you need to update your login information later:
-
-1. Open AkademiTrack
-2. Click the "Innstillinger" (Settings) button
-3. Go to the "Automatisering" section
-4. Click "Endre innloggingsopplysninger" (Change login credentials)
-5. Enter your new information
-6. Click "Lagre" (Save)
-
-## Troubleshooting First Time Setup
-
-**Problem: "Invalid credentials" error**
-- Double-check your username is the full email address
-- Verify your password is correct
-- Make sure you selected the correct school
-- Try logging into iSkole directly to confirm your credentials work
-
-**Problem: Cannot find my school in the dropdown**
-- Make sure you're looking for "Akademiet" schools
-- Contact support if your school is missing
-- You may need to wait for an update that includes your school
-
-**Problem: "Connection error" message**
-- Check your internet connection
-- Try again in a few minutes
-- Feide servers may be temporarily down
-
-**Problem: Setup window won't close after saving**
-- Restart AkademiTrack
-- Your credentials should still be saved
-- Try the setup process again if needed
-
-## Optional: Enable Auto-Start
-
-After completing first time setup, you can enable auto-start features:
-
-**Auto-Start Automation**
-- Automatically begins monitoring when AkademiTrack launches
-- No need to click "Start automatisering" manually
-- Enable in Settings → Automatisering
-
-**Start with System**
-- Launches AkademiTrack when your computer starts
-- Combined with auto-start automation for fully hands-off operation
-- Enable in Settings → Generelt
-- Note: Currently not working on Linux
-
-## Next Steps
-
-Now that your credentials are configured:
-
-1. Read the User Guide to learn how to use AkademiTrack
-2. Click "Start automatisering" to begin monitoring
-3. Configure additional Settings & Configuration options
-4. Let AkademiTrack handle your STU attendance automatically
-
-## Data Privacy
-
-AkademiTrack respects your privacy:
-- Credentials stored locally only
-- No telemetry or usage tracking
-- No data shared with developers
-- Open source - you can verify the code yourself
+- **Windows:** `AkademiTrack.exe` (standalone) or `AkademiTrack-Setup.exe` (installer) or `AkademiTrack-win-Portable.zip`
+- **macOS:** `AkademiTrack-osx-Setup.pkg` (installer) or `AkademiTrack-{version}-osx-Portable.zip`
+- **Linux:** `AkademiTrack` (standalone binary) or `AkademiTrack-linux-Portable.tar.gz`
 
 ---
 
+## Windows Installation
+
+### Option 1: Standalone Executable (Recommended)
+
+**Step 1: Download**
+
+Download `AkademiTrack.exe` from the releases page.
+
+**Step 2: Run**
+
+Double-click `AkademiTrack.exe` to launch - no installation required!
+
+**Step 3: Windows Defender Warning (if prompted)**
+
+If Windows Defender SmartScreen appears:
+1. Click "More info"
+2. Click "Run anyway"
+
+This happens because the app isn't signed with a Microsoft certificate yet. Your data is safe and the application is open source.
+
+### Option 2: Windows Installer
+
+**Step 1: Download**
+
+Download `AkademiTrack-Setup.exe` from the releases page.
+
+**Step 2: Run Installer**
+
+Double-click the installer and follow the setup wizard.
+
+**Step 3: Launch**
+
+The installer will create desktop shortcuts and start menu entries automatically.
+
+### Option 3: Portable ZIP
+
+**Step 1: Download**
+
+Download `AkademiTrack-win-Portable.zip` from the releases page.
+
+**Step 2: Extract**
+
+Right-click the ZIP file and select "Extract All..." Choose your preferred location (e.g., `C:\Program Files\AkademiTrack` or your Desktop).
+
+**Step 3: Run**
+
+Navigate to the extracted folder and double-click `AkademiTrack.exe`.
+
+### Optional: Create a Shortcut
+
+Right-click `AkademiTrack.exe` and select "Create shortcut". Move the shortcut to your Desktop or taskbar for easy access.
+
+---
+
+## macOS Installation
+
+### Option 1: PKG Installer (Recommended)
+
+**Step 1: Download**
+
+Download `AkademiTrack-osx-Setup.pkg` from the releases page.
+
+**Step 2: Install**
+
+Double-click the `.pkg` file and follow the installation wizard. The app will be installed to `/Applications/AkademiTrack.app`.
+
+**Step 3: Remove Quarantine (if needed)**
+
+If macOS blocks the app, open Terminal and run:
+
+```bash
+xattr -cr /Applications/AkademiTrack.app
+```
+
+**Step 4: Launch**
+
+Open AkademiTrack from your Applications folder or Launchpad.
+
+### Option 2: Portable ZIP
+
+**Step 1: Download**
+
+Download `AkademiTrack-{version}-osx-Portable.zip` from the releases page.
+
+**Step 2: Extract**
+
+Double-click the ZIP file. It will extract to `AkademiTrack.app` in your Downloads folder.
+
+**Step 3: Remove Quarantine Attributes**
+
+macOS applies quarantine attributes to downloaded applications. You must remove these before running:
+
+Open Terminal (Applications → Utilities → Terminal) and run:
+
+```bash
+xattr -cr ~/Downloads/AkademiTrack.app
+```
+If you moved the app to a different location, replace ~/Downloads/ with the actual path.
+
+**Step 4: Move to Applications (Optional)
+
+Drag AkademiTrack.app to your Applications folder for easier access.
+
+**Step 5: Run
+
+Double-click AkademiTrack.app to launch.
+
+Troubleshooting macOS Issues
+"AkademiTrack.app is damaged and can't be opened"
+
+This means you didn't remove the quarantine attributes. Run the xattr command from Step 3.
+
+"AkademiTrack.app can't be opened because it is from an unidentified developer"
+
+Go to System Preferences → Security & Privacy
+Click "Open Anyway" next to the AkademiTrack message
+Or right-click the app and select "Open", then click "Open" in the dialog
+Linux Installation
+Option 1: Standalone Binary (Recommended)
+Step 1: Download
+
+Download AkademiTrack (standalone binary) from the releases page.
+
+**Step 2: Make Executable
+
+Open a terminal in your Downloads folder and run:
+```
+chmod +x ./AkademiTrack
+```
+
+**Step 3: Run
+
+Launch the application:
+
+```
+./AkademiTrack
+```
+
+### Option 2: Portable Tarball with System Installation
+
+**Step 1: Download
+
+Download AkademiTrack-linux-Portable.tar.gz from the releases page.
+
+**Step 2: Extract
+
+Open a terminal and navigate to your Downloads folder:
+```
+cd ~/Downloads
+tar -xzf AkademiTrack-linux-Portable.tar.gz
+```
+
+Step 3: Install System-Wide (Optional)
+
+To install to /opt/akademitrack with desktop integration:
+
+```
+cd AkademiTrack
+sudo ./install.sh
+```
+After installation, you can:
+
+Run akademitrack from any terminal
+Launch from your application menu
+Step 4: Run Portable (Without Installation)
+
+If you prefer not to install system-wide:
+
+```
+cd AkademiTrack
+chmod +x ./AkademiTrack
+./AkademiTrack
+```
+
+## First Launch
+After installation, when you first launch AkademiTrack:
+
+- The application will open to the First Time Setup screen
+- Select your Akademiet school from the dropdown
+- Enter your Feide credentials (email and password)
+- Click "Lagre og fortsett" (Save and continue)
+- Your encrypted credentials are now saved for automatic login
+
+## Uninstalling AkademiTrack
+Windows
+If installed with installer:
+
+Go to Settings → Apps → Installed apps
+Find AkademiTrack and click Uninstall
+If using portable/standalone:
+
+Delete the AkademiTrack folder or executable
+Delete the data folder: C:\Users\[YourUsername]\AppData\Local\AkademiTrack
+
+macOS
+If installed with PKG:
+
+**Delete 
+AkademiTrack.app
+
+- Delete the LaunchAgent: ~/Library/LaunchAgents/com.CyberBrothers.akademitrack.plist
+- Delete the data folder: ~/Library/Application Support/AkademiTrack
+
+
+If using portable:
+
+- Delete AkademiTrack.app from wherever you placed it
+- Delete the data folder: ~/Library/Application Support/AkademiTrack
+
+Linux
+If installed with install.sh:
+
+```
+sudo rm -rf /opt/akademitrack
+sudo rm /usr/share/applications/akademitrack.desktop
+sudo rm /usr/local/bin/akademitrack
+```
+
+If using portable/standalone:
+
+- Delete the AkademiTrack folder or binary
+- Delete the data folder: ~/.config/AkademiTrack
+
+## Next Steps
+Now that AkademiTrack is installed:
+
+- Complete the First Time Setup to configure your credentials
+- Read the User Guide to learn how to use all features
+- Check out Settings & Configuration to customize your experience
+
 ## Need Help?
 
-If you're having trouble with first time setup:
+If you encounter any issues during installation:
 
-- Check the Troubleshooting page
-- Visit the FAQ page
-- Create an issue on GitHub
-- Contact the developers directly
+- Check the [Troubleshooting](https://github.com/CyberGutta/AkademiTrack/wiki/Troubleshooting) page
+- Create an [issue on GitHub](https://github.com/CyberGutta/AkademiTrack/issues)
+- **Email:** cyberbrothershq@gmail.com
+- **Website:** [cybergutta.github.io/AkademietTrack](https://cybergutta.github.io/AkademietTrack)
