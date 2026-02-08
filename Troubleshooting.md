@@ -266,20 +266,6 @@ Before diving into specific issues, try these general steps:
 
 ---
 
-## Known Issues
-
-Current known issues in version 1.2.0:
-
-### Linux Auto-Start Bug
-
-**Issue:** "Start with system" feature doesn't work on Linux
-
-**Status:** Will be fixed in a future update
-
-**Workaround:** Manually launch AkademiTrack when needed
-
----
-
 ## Data and Privacy Issues
 
 ### Problem: Want to clear all data
