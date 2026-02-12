@@ -34,7 +34,6 @@ New to AkademiTrack? Follow these steps:
 - **🧠 Intelligent Monitoring** - Only tracks today's STU sessions
 - **🚫 Conflict Detection** - Automatically skips STU sessions that overlap with other classes
 - **🔔 Smart Notifications** - Queue-based notification system with priorities
-- **🔄 Automatic Updates** - Checks for new versions every 30 minutes
 - **📊 Detailed Logging** - Comprehensive activity logs with debug mode
 
 ## 🎯 How It Works
